@@ -90,7 +90,7 @@ function startGame(){
   try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.state==='suspended'&&ac.resume()}catch(e){}
 }
 function showOv(title,html,btn){T.textContent=title;D.innerHTML=html;B.textContent=btn;ov.classList.remove('hide')}
-function menu(){showOv('Strašne hladný psík','Pomôž psíkovi zbierať <b>piškóty</b> a vyhni sa ľuďom na ceste.<br><br>👈 👉 <b>podrž palec</b> na ľavej alebo pravej strane obrazovky<br>👆 potiahni hore = skok<br>🧲 ťuk na lištu dole = magnet<br><small>(klávesnica: podrž ←/→, ↑ skok, ↓ magnet)</small>','HRAŤ')}
+function menu(){showOv('Strašne hladný psík','Pomôž Lilke zbierať <b>piškóty</b> a vyhni sa Miške a Peťovi na ceste.<br><br>👈 👉 <b>podrž palec</b> na ľavej alebo pravej strane obrazovky<br>👆 potiahni hore = skok<br>🧲 ťuk na lištu dole = magnet<br><small>(klávesnica: podrž ←/→, ↑ skok, ↓ magnet)</small>','HRAŤ')}
 function setPause(p){
   ptr.clear();kb.l=kb.r=0;
   if(p&&state==='play'){state='pause';showOv('PAUZA','Skóre: <b>'+score()+'</b>','POKRAČOVAŤ')}
